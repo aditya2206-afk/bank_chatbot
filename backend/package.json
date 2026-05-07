@@ -1,0 +1,26 @@
+{
+  "name": "nova-ai-backend",
+  "version": "1.0.0",
+  "description": "Nova AI Chatbot Backend — Gemini-powered general-purpose assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "ai",
+    "gemini"
+  ],
+  "author": "Aditya",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "nodemon": "^3.1.14"
+  }
+}

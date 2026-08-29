@@ -1,0 +1,6 @@
+◇ injected env (3) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+
+🚀 Nova AI Backend running on http://localhost:5001
+📡 Health check: http://localhost:5001/api/health
+🔑 API Key: Configured
+
